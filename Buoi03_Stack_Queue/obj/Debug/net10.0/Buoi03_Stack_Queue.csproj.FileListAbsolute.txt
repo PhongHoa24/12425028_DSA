@@ -1,0 +1,16 @@
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.exe
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.deps.json
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.runtimeconfig.json
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.dll
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\bin\Debug\net10.0\Buoi03_Stack_Queue.pdb
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.AssemblyInfoInputs.cache
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.AssemblyInfo.cs
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.csproj.CoreCompileInputs.cache
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.sourcelink.json
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.dll
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\refint\Buoi03_Stack_Queue.dll
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.pdb
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_Stack_Queue.genruntimeconfig.cache
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\ref\Buoi03_Stack_Queue.dll
+C:\Users\Lecoo\12425028_DSA\Buoi03_Stack_Queue\obj\Debug\net10.0\Buoi03_S.E5B531A3.Up2Date

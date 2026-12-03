@@ -1,0 +1,16 @@
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.exe
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.deps.json
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.runtimeconfig.json
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.dll
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\bin\Debug\net10.0\Buoi04_Cay.pdb
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.AssemblyInfoInputs.cache
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.AssemblyInfo.cs
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.csproj.CoreCompileInputs.cache
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.sourcelink.json
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.dll
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\refint\Buoi04_Cay.dll
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.pdb
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.genruntimeconfig.cache
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\ref\Buoi04_Cay.dll
+C:\Users\Lecoo\12425028_DSA\Buoi04_Cay\obj\Debug\net10.0\Buoi04_Cay.csproj.Up2Date
