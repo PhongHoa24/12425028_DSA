@@ -1,0 +1,16 @@
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\bin\Debug\net10.0\Buoi06_TimKiem.exe
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\bin\Debug\net10.0\Buoi06_TimKiem.deps.json
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\bin\Debug\net10.0\Buoi06_TimKiem.runtimeconfig.json
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\bin\Debug\net10.0\Buoi06_TimKiem.dll
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\bin\Debug\net10.0\Buoi06_TimKiem.pdb
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.AssemblyInfoInputs.cache
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.AssemblyInfo.cs
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.csproj.CoreCompileInputs.cache
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.sourcelink.json
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.dll
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\refint\Buoi06_TimKiem.dll
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.pdb
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_TimKiem.genruntimeconfig.cache
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\ref\Buoi06_TimKiem.dll
+C:\Users\Lecoo\12425028_DSA\Buoi06_TimKiem\obj\Debug\net10.0\Buoi06_T.4A4E66B7.Up2Date

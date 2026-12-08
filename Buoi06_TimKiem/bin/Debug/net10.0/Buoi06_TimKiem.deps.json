@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Buoi06_TimKiem/1.0.0": {
+        "runtime": {
+          "Buoi06_TimKiem.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Buoi06_TimKiem/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
